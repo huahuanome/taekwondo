@@ -1,0 +1,14 @@
+{
+  "rules": {
+    ".read": true,
+    ".write": "auth != null && auth.uid == 'dmU0iYhlOpMqc5sSbjWT00kBlfn1'",
+    "matches": {
+      "$match": {
+        ".validate": "newData.hasChildren(['id','stage','red','blue','status','state'])",
+        "status": {
+          ".validate": "newData.isString() && (newData.val() == '未開始' || newData.val() == '進行中' || newData.val() == '已結束')"
+        }
+      }
+    }
+  }
+}

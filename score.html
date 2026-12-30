@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>逐風盃 | 計分台</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="header-inner"><a class="brand" href="index.html"><span class="brand-icon">逐</span><div><small>SCORE CONTROL</small><h1 id="event-title">逐風盃・跆拳道對打賽</h1></div></a><div class="connection-area"><span id="connection" class="connection offline">● 離線</span><small id="last-update">最後更新 —</small></div></div></header>
+<div id="offline-note" class="notice" role="status">目前離線，禁止計分及資料變更。</div>
+<main>
+<div id="message" class="notice" role="status" hidden></div>
+<section id="login-panel" class="login-panel panel">
+  <a href="index.html">← 觀眾頁</a><h2>計分員登入</h2><p class="muted">使用本賽事的 Firebase Authentication 帳號。</p>
+  <form id="login-form"><label for="email">電子郵件</label><input id="email" value="scorer@just.example" type="email" autocomplete="username" required><label for="password">密碼</label><input id="password" type="password" autocomplete="current-password" required><button type="submit" class="primary">登入</button></form>
+</section>
+<section id="dashboard" hidden></section>
+</main>
+<footer></footer><script type="module" src="score.js"></script></body></html>
